@@ -1,0 +1,53 @@
+{
+  "name": "mcp-mobile-phone-waterfall-orchestrator",
+  "version": "1.0.3",
+  "description": "MCP server for Mobile Phone Waterfall. Find mobile phone numbers by chaining your own Prospeo, Lusha, ContactOut, and FullEnrich keys: one row per contact with the number, line type, country, Do Not Call flag, and the provider credits used. Runs on Apify.",
+  "mcpServers": {
+    "mcp-mobile-phone-waterfall-orchestrator": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-mobile-phone-waterfall-orchestrator"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}",
+        "PROSPEO_API_KEY": "${PROSPEO_API_KEY}",
+        "LUSHA_API_KEY": "${LUSHA_API_KEY}",
+        "CONTACTOUT_API_KEY": "${CONTACTOUT_API_KEY}",
+        "FULLENRICH_API_KEY": "${FULLENRICH_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    },
+    {
+      "name": "PROSPEO_API_KEY",
+      "description": "Prospeo Api Key for this server",
+      "envVar": "PROSPEO_API_KEY",
+      "sensitive": true
+    },
+    {
+      "name": "LUSHA_API_KEY",
+      "description": "Lusha Api Key for this server",
+      "envVar": "LUSHA_API_KEY",
+      "sensitive": true
+    },
+    {
+      "name": "CONTACTOUT_API_KEY",
+      "description": "Contactout Api Key for this server",
+      "envVar": "CONTACTOUT_API_KEY",
+      "sensitive": true
+    },
+    {
+      "name": "FULLENRICH_API_KEY",
+      "description": "Fullenrich Api Key for this server",
+      "envVar": "FULLENRICH_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
