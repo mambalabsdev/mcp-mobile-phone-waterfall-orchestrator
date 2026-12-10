@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-mobile-phone-waterfall-orchestrator"
+        "@mambalabsdev/mcp-mobile-phone-waterfall-orchestrator@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token",
