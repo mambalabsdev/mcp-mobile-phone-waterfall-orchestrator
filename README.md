@@ -14,7 +14,7 @@ actor (Actor ID `6OOgPktf7RIa5XCOP`) on Apify.
 
 The Prospeo path has been run live on a real key (2026-10-19). The Lusha, ContactOut, and
 FullEnrich steps are built to each provider's documented API but have not yet been run on a live
-key; every run summary lists them under `providers_not_live_verified`. No key is stored.
+key; every run summary lists them under `providers_not_live_verified`. The run summary row also carries `cost_per_found_by_provider`: calls, credits, mobiles found, and credits per found number for each provider. No key is stored.
 
 ## Tool
 
